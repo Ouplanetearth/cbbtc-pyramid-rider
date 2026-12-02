@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="158" height="20" role="img" aria-label="Dev Net PnL: +$30.62">
-  <rect width="93" height="20" rx="3" fill="#18181D"/>
-  <rect x="93" width="65" height="20" rx="3" fill="#22C55E"/>
-  <rect x="93" width="4" height="20" fill="#22C55E"/>
-  <g fill="#FAFAFA" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="11" font-weight="600">
-    <text x="46.5" y="14">Dev Net PnL</text>
-    <text x="125.5" y="14" fill="#09090B">+$30.62</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="20" role="img" aria-label="dev pnl: +$30.62">
+  <rect width="74" height="20" rx="3" fill="#24292e"/>
+  <rect x="74" width="70" height="20" rx="3" fill="#2ea44f"/>
+  <g fill="#fff" font-family="Verdana,Geneva,sans-serif" font-size="11" text-anchor="middle">
+    <text x="37" y="14">dev pnl</text>
+    <text x="109" y="14">+$30.62</text>
   </g>
 </svg>

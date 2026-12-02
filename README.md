@@ -1,10 +1,14 @@
 # cbbtc-pyramid-rider
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Ouplanetearth/cbbtc-pyramid-rider/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Ouplanetearth/cbbtc-pyramid-rider/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 ![Dev Net PnL](./badges/dev-pnl.svg)
 ![Max Drawdown](./badges/max-dd.svg)
 ![Guardrails](./badges/guardrails.svg)
 
-Deterministic, strictly causal Python 3.13 trading agent for `cbBTC/USDC` 1-minute bars (`agent-fun/bars-replay/v1`).
+Deterministic, strictly causal Python 3.13 trading agent for `cbBTC/USDC` 1-minute bars (`agent-fun/bars-replay/v1`), entered in [make.fun · Race a BTC trading bot live for 24 hours](https://make.fun/bounty/btc-race-24h-20261201-1800) (ref: `kb4d96z1`).
 
 ## Strategy Modules (`main.py`)
 
